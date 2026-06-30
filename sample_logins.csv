@@ -1,0 +1,7 @@
+timestamp,user_id,email,country,city,device_id,ip_address,status,is_new_device,is_vpn,minutes_since_last_login,km_from_last_login,failed_attempts_15m
+2026-06-01 09:15:00,U1001,ali@example.com,Australia,Brisbane,DVC-001,203.0.113.11,success,false,false,1440,12,0
+2026-06-01 09:25:00,U1002,sarah@example.com,Australia,Sydney,DVC-092,203.0.113.56,failed,true,false,60,5,2
+2026-06-01 10:00:00,U1003,john@example.com,Pakistan,Karachi,DVC-400,198.51.100.12,success,true,true,25,11950,0
+2026-06-01 10:10:00,U1004,mia@example.com,Australia,Melbourne,DVC-014,203.0.113.99,failed,false,false,10,2,4
+2026-06-01 11:05:00,U1005,noah@example.com,Singapore,Singapore,DVC-777,192.0.2.50,success,true,true,35,6140,1
+2026-06-01 12:20:00,U1006,emma@example.com,Australia,Brisbane,DVC-019,203.0.113.102,success,false,false,300,18,0
